@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Rivello | Extracción de árboles, limpieza de terrenos y venta de áridos en Rosario y Funes</title>
-  <meta name="description" content="Rivello: extracción de árboles, limpieza de terrenos y venta de áridos en Rosario, Funes y alrededores. Camión y motobomba propios. Pedí presupuesto por WhatsApp.">
+  <meta name="description" content="Rivello: extracción de árboles, limpieza de terrenos y venta de áridos en Rosario, Funes y alrededores. Camión propio. Pedí presupuesto por WhatsApp.">
   <meta name="theme-color" content="#0a0f0c">
   <meta name="color-scheme" content="dark">
   <meta name="robots" content="index,follow">
@@ -15,10 +15,10 @@
   <meta property="og:locale" content="es_AR">
   <meta property="og:site_name" content="Rivello — Equipo y Transporte Profesional">
   <meta property="og:title" content="Rivello | Extracción de árboles, limpieza de terrenos y venta de áridos en Rosario y Funes">
-  <meta property="og:description" content="Extracción de árboles, limpieza de terrenos, venta de áridos y leña, hidrolavado y vaciado de piscinas en Rosario y Funes. Camión y motobomba propios. Presupuesto sin cargo por WhatsApp.">
+  <meta property="og:description" content="Extracción de árboles, limpieza de terrenos, venta de áridos y leña, hidrolavado y vaciado de piscinas en Rosario y Funes. Camión propio. Presupuesto sin cargo por WhatsApp.">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Rivello | Trabajo pesado, resuelto en Rosario y Funes">
-  <meta name="twitter:description" content="Extracción de árboles, limpieza de terrenos, venta de áridos y leña, hidrolavado y vaciado de piscinas. Camión y motobomba propios. Pedí presupuesto por WhatsApp.">
+  <meta name="twitter:description" content="Extracción de árboles, limpieza de terrenos, venta de áridos y leña, hidrolavado y vaciado de piscinas. Camión propio. Pedí presupuesto por WhatsApp.">
 
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2314532d'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='38' font-weight='700' text-anchor='middle' fill='%23dcfce7'%3ER%3C/text%3E%3Ccircle cx='50' cy='48' r='6' fill='%23f59e0b'/%3E%3C/svg%3E">
 
@@ -726,6 +726,7 @@
       gap: .9rem .65rem;
     }
     .trust__item { display: flex; align-items: center; gap: .6rem; min-width: 0; }
+    .trust__item:last-child { grid-column: 1 / -1; }
     .trust__icon {
       display: grid;
       place-items: center;
@@ -754,10 +755,10 @@
     }
     @media (min-width: 820px) {
       .trust { padding-block: 1.35rem; }
-      .trust__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; }
+      .trust__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; }
       .trust__item { padding-inline: 1.35rem; }
       .trust__item:first-child { padding-left: 0; }
-      .trust__item:last-child { padding-right: 0; }
+      .trust__item:last-child { grid-column: auto; padding-right: 0; }
       .trust__item + .trust__item { border-left: 1px solid var(--line); }
       .trust__title { font-size: .9rem; }
     }
@@ -1955,16 +1956,6 @@
         <path d="M2.6 16.5h2M8.6 16.5h8M20 16.5h1.4"/>
       </g>
     </symbol>
-    <symbol id="icon-pump" viewBox="0 0 24 24">
-      <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="4" y="8.2" width="9.4" height="10.8" rx="2"/>
-        <path d="M8.7 8.2V5.8h4v2.4"/>
-        <path d="M13.4 11.6h3l2.4-2.4"/>
-        <path d="M18.8 11.6v6.2"/>
-        <path d="M8.7 12.2c1.1 1.4 1.7 2.4 1.7 3.2a1.7 1.7 0 0 1-3.4 0c0-.8.6-1.8 1.7-3.2Z"/>
-        <path d="M4 20.2h16"/>
-      </g>
-    </symbol>
     <symbol id="icon-shield" viewBox="0 0 24 24">
       <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
         <path d="M12 2.8 19 5.7v5.4c0 4.7-2.9 8.2-7 10-4.1-1.8-7-5.3-7-10V5.7L12 2.8Z"/>
@@ -2094,10 +2085,6 @@
               <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-truck"></use></svg>
               Camión propio
             </li>
-            <li class="equip-chip">
-              <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-pump"></use></svg>
-              Motobomba propia
-            </li>
           </ul>
 
           <div class="hero__actions">
@@ -2141,13 +2128,6 @@
             <span class="trust__text">
               <span class="trust__title">Camión propio</span>
               <span class="trust__sub">Carga y retiro</span>
-            </span>
-          </li>
-          <li class="trust__item">
-            <span class="trust__icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#icon-pump"></use></svg></span>
-            <span class="trust__text">
-              <span class="trust__title">Motobomba propia</span>
-              <span class="trust__sub">Vaciado e hidrolavado</span>
             </span>
           </li>
           <li class="trust__item">
@@ -2264,7 +2244,7 @@
               <span class="service-card__num" aria-hidden="true">07</span>
             </div>
             <h3>Lavado e hidrolavado interior y exterior</h3>
-            <p>Lavado e hidrolavado de interiores y exteriores: patios, veredas, frentes, galpones y superficies. Con motobomba propia.</p>
+            <p>Lavado e hidrolavado de interiores y exteriores: patios, veredas, frentes, galpones y superficies.</p>
             <a class="service-card__cta" href="https://wa.me/5493417437110?text=Hola%20Rivello%2C%20quiero%20pedir%20un%20presupuesto%20por%20lavado%20e%20hidrolavado." target="_blank" rel="noopener" aria-label="Pedir presupuesto por WhatsApp por lavado e hidrolavado">
               <span>Pedir presupuesto</span>
               <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow"></use></svg>
@@ -2277,7 +2257,7 @@
               <span class="service-card__num" aria-hidden="true">08</span>
             </div>
             <h3>Vaciado de piscinas</h3>
-            <p>Vaciado de piscinas con motobomba propia, para que puedas limpiarla, repararla o prepararla para la temporada.</p>
+            <p>Vaciado de piscinas para que puedas limpiarla, repararla o prepararla para la temporada.</p>
             <a class="service-card__cta" href="https://wa.me/5493417437110?text=Hola%20Rivello%2C%20quiero%20pedir%20un%20presupuesto%20por%20vaciado%20de%20piscinas." target="_blank" rel="noopener" aria-label="Pedir presupuesto por WhatsApp por vaciado de piscinas">
               <span>Pedir presupuesto</span>
               <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow"></use></svg>
@@ -2303,18 +2283,14 @@
         <div class="about__copy reveal">
           <p class="eyebrow">Sobre Rivello</p>
           <h2 class="section-title" id="nosotros-title">Equipo propio, <span class="accent">trabajo directo.</span></h2>
-          <p style="margin-top: 1.15rem;">Rivello es un equipo de Rosario que trabaja en obra, campo y patio. Hacemos extracción de árboles, limpieza de terrenos, venta y entrega de áridos, hidrolavado y vaciado de piscinas con camión y motobomba propios.</p>
-          <p>Tener el equipo propio nos permite organizar el trabajo de principio a fin: no dependemos de un tercero para cargar, retirar o vaciar. Vos nos contás qué necesitás, te pasamos el presupuesto y coordinamos el día para hacerlo.</p>
+          <p style="margin-top: 1.15rem;">Rivello es un equipo de Rosario que trabaja en obra, campo y patio. Hacemos extracción de árboles, limpieza de terrenos, venta y entrega de áridos, hidrolavado y vaciado de piscinas con camión propio.</p>
+          <p>Tener el equipo propio nos permite organizar el trabajo de principio a fin: no dependemos de un tercero para cargar y retirar. Vos nos contás qué necesitás, te pasamos el presupuesto y coordinamos el día para hacerlo.</p>
 
           <h3 class="about__subhead">Por qué elegirnos</h3>
           <ul class="check-list">
             <li>
               <span class="check-list__icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#icon-check"></use></svg></span>
               <span><strong>Camión propio para cargar, retirar y entregar.</strong> Los restos y los materiales viajan con nosotros, sin esperar a un tercero.</span>
-            </li>
-            <li>
-              <span class="check-list__icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#icon-check"></use></svg></span>
-              <span><strong>Motobomba propia para vaciar e hidrolavar.</strong> El equipo para piscinas y limpieza con agua está en casa.</span>
             </li>
             <li>
               <span class="check-list__icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#icon-check"></use></svg></span>
@@ -2340,13 +2316,6 @@
               <span>
                 <span class="equip__name">Camión propio</span>
                 <span class="equip__desc">Para retirar restos, trasladar áridos y llegar a la obra.</span>
-              </span>
-            </li>
-            <li class="equip">
-              <span class="equip__icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#icon-pump"></use></svg></span>
-              <span>
-                <span class="equip__name">Motobomba propia</span>
-                <span class="equip__desc">Para vaciar piscinas e hidrolavar superficies.</span>
               </span>
             </li>
           </ul>
@@ -2544,7 +2513,7 @@
           <li class="step-card reveal" style="--d: 160ms">
             <span class="step-card__num" aria-hidden="true">03</span>
             <h3>Coordinamos el trabajo y lo hacemos</h3>
-            <p>Definimos día y horario. Llegamos con camión y motobomba propios y dejamos todo listo.</p>
+            <p>Definimos día y horario. Llegamos con camión propio y dejamos todo listo.</p>
           </li>
         </ol>
       </div>
@@ -2710,7 +2679,7 @@
               <span class="brand__tag">Equipo y Transporte Profesional</span>
             </span>
           </a>
-          <p class="footer__desc">Extracción de árboles, limpieza de terrenos, venta de áridos y leña, hidrolavado y vaciado de piscinas. Con camión y motobomba propios.</p>
+          <p class="footer__desc">Extracción de árboles, limpieza de terrenos, venta de áridos y leña, hidrolavado y vaciado de piscinas. Con camión propio.</p>
           <p class="footer__zone"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-pin"></use></svg> Rosario, Funes y alrededores</p>
         </div>
 
@@ -2792,7 +2761,7 @@
     "@type": "HomeAndConstructionBusiness",
     "name": "Rivello — Equipo y Transporte Profesional",
     "slogan": "Equipo y Transporte Profesional",
-    "description": "Extracción de árboles, limpieza de terrenos, venta de áridos y leña, lavado e hidrolavado y vaciado de piscinas en Rosario, Funes y alrededores. Camión y motobomba propios.",
+    "description": "Extracción de árboles, limpieza de terrenos, venta de áridos y leña, lavado e hidrolavado y vaciado de piscinas en Rosario, Funes y alrededores. Camión propio.",
     "telephone": "+5493417437110",
     "sameAs": ["https://www.instagram.com/josiasrivello/"],
     "address": {
@@ -2822,8 +2791,8 @@
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Venta de arena", "description": "Arena para construcción, contrapisos y terminaciones." } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Venta de granza", "description": "Granza para contrapisos, drenajes y caminos." } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Venta de leña", "description": "Leña para estufas, salamandras y parrillas." } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Lavado e hidrolavado interior y exterior", "description": "Lavado e hidrolavado con motobomba propia." } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Vaciado de piscinas", "description": "Vaciado de piscinas con motobomba propia." } }
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Lavado e hidrolavado interior y exterior", "description": "Lavado e hidrolavado de interiores y exteriores." } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Vaciado de piscinas", "description": "Vaciado de piscinas." } }
       ]
     }
   }
