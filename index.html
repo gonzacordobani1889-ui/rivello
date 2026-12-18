@@ -475,7 +475,7 @@
         display: inline-flex;
         align-items: center;
         min-height: 44px;
-        padding: .5rem .72rem;
+        padding: .5rem .62rem;
         border-radius: 10px;
         color: #c8d8cd;
         font-size: .875rem;
@@ -1461,7 +1461,81 @@
     }
 
     /* ============================================================
-       12. CTA final
+       12. Panel captador de presupuesto
+       ============================================================ */
+    .lead {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(70% 80% at 8% 10%, rgba(34, 197, 94, .09) 0%, rgba(34, 197, 94, 0) 62%),
+        radial-gradient(60% 70% at 95% 90%, rgba(245, 158, 11, .06) 0%, rgba(245, 158, 11, 0) 64%),
+        linear-gradient(180deg, #0a0f0c 0%, #08130e 100%);
+      border-top: 1px solid var(--line);
+    }
+    .lead__grid { display: grid; gap: 2.2rem; align-items: center; }
+    .lead__copy .section-title { max-width: 14ch; }
+    .lead__text { max-width: 34rem; margin-top: 1rem; color: var(--muted); font-size: 1rem; line-height: 1.7; text-wrap: pretty; }
+    .lead__benefits { display: grid; gap: .6rem; margin-top: 1.35rem; }
+    .lead__benefits li { display: flex; align-items: flex-start; gap: .55rem; color: var(--muted); font-size: .9rem; line-height: 1.55; }
+    .lead__benefits .icon { flex: none; width: 1rem; height: 1rem; margin-top: .24rem; color: var(--green-300); }
+    .lead__note { max-width: 31rem; margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--subtle); font-size: .8rem; line-height: 1.55; }
+    .lead__card {
+      position: relative;
+      padding: clamp(1.15rem, 2.8vw, 1.7rem);
+      border: 1px solid var(--line-strong);
+      border-radius: 24px;
+      background: linear-gradient(165deg, rgba(18, 48, 31, .88) 0%, rgba(7, 19, 12, .97) 62%, rgba(5, 15, 9, .98) 100%);
+      box-shadow: 0 42px 80px -46px rgba(0, 0, 0, .95), inset 0 1px 0 rgba(255, 255, 255, .08);
+      isolation: isolate;
+    }
+    .lead__card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      border-radius: inherit;
+      background: radial-gradient(80% 60% at 100% 0%, rgba(34, 197, 94, .12) 0%, rgba(34, 197, 94, 0) 60%);
+      pointer-events: none;
+    }
+    .lead-form__grid { display: grid; gap: .85rem; }
+    .lead-form .field select {
+      width: 100%;
+      min-height: 48px;
+      padding: .7rem 2.35rem .7rem .8rem;
+      border: 1px solid rgba(209, 250, 229, .34);
+      border-radius: 11px;
+      background-color: rgba(2, 11, 6, .62);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5l5-5' fill='none' stroke='%23aec0b4' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right .85rem center;
+      background-size: 12px 8px;
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.45;
+      appearance: none;
+      -webkit-appearance: none;
+      cursor: pointer;
+      transition: border-color .16s ease, background-color .16s ease;
+    }
+    .lead-form .field select:invalid { color: #a3b8aa; }
+    .lead-form .field select option { color: var(--ink); background-color: #08150e; }
+    .lead-form .field select:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-color: rgba(253, 230, 138, .7); }
+    .field--optional { color: var(--subtle); font-weight: 400; font-size: .9em; }
+    .lead-form .btn { width: 100%; min-height: 52px; margin-top: 1rem; border-radius: 14px; font-size: .97rem; }
+    .lead-form__note { margin-top: .7rem; color: rgba(225, 244, 232, .8); font-size: .72rem; line-height: 1.5; text-align: center; }
+    .lead-form__status { margin-top: .6rem; color: var(--amber-300); font-size: .8rem; line-height: 1.45; text-align: center; }
+    .lead-form__status:empty { display: none; }
+    @media (min-width: 560px) {
+      .lead-form__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .lead-form__grid .field--full { grid-column: 1 / -1; }
+    }
+    @media (min-width: 980px) {
+      .lead__grid { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(2.5rem, 5vw, 4.5rem); }
+    }
+
+    /* ============================================================
+       13. CTA final
        ============================================================ */
     .cta-final {
       position: relative;
@@ -2039,6 +2113,7 @@
         <a href="#zona">Zona</a>
         <a href="#galeria">Galería</a>
         <a href="#preguntas">Preguntas</a>
+        <a href="#presupuesto">Presupuesto</a>
       </nav>
 
       <div class="header__actions">
@@ -2060,6 +2135,7 @@
             <a href="#zona">Zona <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow"></use></svg></a>
             <a href="#galeria">Galería <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow"></use></svg></a>
             <a href="#preguntas">Preguntas frecuentes <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow"></use></svg></a>
+            <a href="#presupuesto">Presupuesto <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow"></use></svg></a>
           </nav>
         </details>
       </div>
@@ -2606,9 +2682,88 @@
     </section>
 
     <!-- ============================================================
+         PANEL CAPTADOR DE PRESUPUESTO
+         ============================================================ -->
+    <section class="section lead" id="presupuesto" aria-labelledby="lead-title">
+      <div class="container lead__grid">
+        <div class="lead__copy reveal">
+          <p class="eyebrow">Sin compromiso</p>
+          <h2 class="section-title" id="lead-title">Pedí tu presupuesto <span class="accent">sin cargo.</span></h2>
+          <p class="lead__text">Completá el formulario y te pasamos a WhatsApp con el resumen del trabajo. Así podemos confirmar disponibilidad y pasarte el presupuesto.</p>
+          <ul class="lead__benefits">
+            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-check"></use></svg> Trato directo por WhatsApp</li>
+            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-check"></use></svg> Camión propio para cargar y retirar</li>
+            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-check"></use></svg> Rosario, Funes y alrededores</li>
+            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-clock"></use></svg> Pedimos al menos un día de anticipación</li>
+          </ul>
+          <p class="lead__note">Cada trabajo se cotiza según lo que necesita y la zona. El presupuesto te lo confirma Rivello por WhatsApp.</p>
+        </div>
+
+        <div class="lead__card reveal" style="--d: 80ms">
+          <form class="lead-form" id="lead-form" action="https://wa.me/5493417437110" method="get">
+            <div class="lead-form__grid">
+              <div class="field field--full">
+                <label for="lead-nombre">Nombre y apellido</label>
+                <input id="lead-nombre" type="text" autocomplete="name" maxlength="80" placeholder="Ej.: Marta García" required>
+              </div>
+              <div class="field">
+                <label for="lead-telefono">WhatsApp</label>
+                <input id="lead-telefono" type="tel" inputmode="tel" autocomplete="tel" maxlength="30" placeholder="Con código de área" required>
+              </div>
+              <div class="field">
+                <label for="lead-zona">Zona</label>
+                <select id="lead-zona" required>
+                  <option value="" selected disabled>Elegí una opción</option>
+                  <option>Rosario</option>
+                  <option>Funes</option>
+                  <option>Alrededores</option>
+                  <option>Otra zona / no sé</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="lead-servicio">Tipo de trabajo</label>
+                <select id="lead-servicio" required>
+                  <option value="" selected disabled>Elegí una opción</option>
+                  <option>Extracción de árboles</option>
+                  <option>Limpieza de terrenos y desmalezado</option>
+                  <option>Venta de tierra</option>
+                  <option>Venta de arena</option>
+                  <option>Venta de granza</option>
+                  <option>Venta de leña</option>
+                  <option>Lavado e hidrolavado</option>
+                  <option>Vaciado de piscinas</option>
+                  <option>Otro trabajo / no sé</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="lead-plazo">¿Para cuándo?</label>
+                <select id="lead-plazo" required>
+                  <option value="" selected disabled>Elegí una opción</option>
+                  <option>En 1 a 3 días</option>
+                  <option>Esta semana</option>
+                  <option>Más adelante / a coordinar</option>
+                </select>
+              </div>
+              <div class="field field--full">
+                <label for="lead-detalle">Detalle del trabajo <span class="field--optional">(opcional)</span></label>
+                <textarea id="lead-detalle" name="text" rows="3" maxlength="700" placeholder="Contanos qué hay que hacer, tamaño o cantidad y si hay acceso para camión."></textarea>
+              </div>
+            </div>
+            <button class="btn btn--wa" type="submit">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-whatsapp"></use></svg>
+              Quiero mi presupuesto
+            </button>
+            <p class="lead-form__note" id="lead-form-note">Al enviar, se abre WhatsApp con tu mensaje armado para que lo revises y lo envíes vos. Esta página no guarda tus datos.</p>
+            <p class="lead-form__status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
          CTA FINAL
          ============================================================ -->
-    <section class="cta-final" id="presupuesto" aria-labelledby="cta-title">
+    <section class="cta-final" id="hablemos" aria-labelledby="cta-title">
       <span class="cta-final__watermark" aria-hidden="true">R</span>
       <div class="container cta-final__inner reveal">
         <p class="eyebrow">Presupuesto sin cargo</p>
@@ -2630,37 +2785,6 @@
           <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-shield"></use></svg> Presupuesto sin cargo</li>
         </ul>
 
-        <details class="wa-builder">
-          <summary>
-            <span class="wa-builder__summary-icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#icon-whatsapp"></use></svg></span>
-            <span class="wa-builder__summary-text">¿Preferís armarlo vos?<small>Completá 3 datos y abrí WhatsApp con el mensaje listo.</small></span>
-            <span class="wa-builder__toggle" aria-hidden="true"><svg class="icon" focusable="false"><use href="#icon-plus"></use></svg></span>
-          </summary>
-          <form class="wa-builder__form" id="wa-form" action="https://wa.me/5493417437110" method="get">
-            <div class="wa-builder__grid">
-              <div class="field">
-                <label for="wa-nombre">Nombre</label>
-                <input id="wa-nombre" type="text" autocomplete="name" maxlength="60" placeholder="Tu nombre" required>
-              </div>
-              <div class="field">
-                <label for="wa-telefono">Tu WhatsApp</label>
-                <input id="wa-telefono" type="tel" inputmode="tel" autocomplete="tel" maxlength="30" placeholder="Con código de área" required>
-              </div>
-              <div class="field field--full">
-                <label for="wa-necesidad">¿Qué necesitás?</label>
-                <textarea id="wa-necesidad" name="text" rows="3" maxlength="600" placeholder="Contanos el trabajo, la zona y los detalles que tengas." required></textarea>
-              </div>
-            </div>
-            <div class="wa-builder__foot">
-              <button class="btn btn--wa" type="submit">
-                <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-whatsapp"></use></svg>
-                Abrir WhatsApp con mi mensaje
-              </button>
-              <p class="wa-builder__note" id="wa-builder-note">Se abre WhatsApp con tu mensaje para que lo revises y lo envíes vos. Esta página no guarda tus datos.</p>
-            </div>
-            <p class="wa-builder__status" role="status" aria-live="polite"></p>
-          </form>
-        </details>
       </div>
     </section>
   </main>
@@ -2918,34 +3042,46 @@
         }, 900);
       }
 
-      /* Formulario opcional: arma el mensaje y abre WhatsApp.
-         Sin JS, el form hace GET a wa.me con el campo "text" (fallback nativo). */
-      var waForm = document.getElementById('wa-form');
-      if (waForm) {
-        var waStatus = waForm.querySelector('.wa-builder__status');
-        var waNombre = document.getElementById('wa-nombre');
-        var waTelefono = document.getElementById('wa-telefono');
-        var waNecesidad = document.getElementById('wa-necesidad');
+      /* Panel captador: arma el resumen y abre WhatsApp. */
+      var leadForm = document.getElementById('lead-form');
+      if (leadForm) {
+        var leadStatus = leadForm.querySelector('.lead-form__status');
+        var leadNombre = document.getElementById('lead-nombre');
+        var leadTelefono = document.getElementById('lead-telefono');
+        var leadZona = document.getElementById('lead-zona');
+        var leadServicio = document.getElementById('lead-servicio');
+        var leadPlazo = document.getElementById('lead-plazo');
+        var leadDetalle = document.getElementById('lead-detalle');
 
-        waForm.addEventListener('submit', function (event) {
-          var nombre = waNombre ? waNombre.value.trim() : '';
-          var telefono = waTelefono ? waTelefono.value.trim() : '';
-          var necesidad = waNecesidad ? waNecesidad.value.trim() : '';
+        leadForm.addEventListener('submit', function (event) {
+          var nombre = leadNombre ? leadNombre.value.trim() : '';
+          var telefono = leadTelefono ? leadTelefono.value.trim() : '';
+          var zona = leadZona ? leadZona.value : '';
+          var servicio = leadServicio ? leadServicio.value : '';
+          var plazo = leadPlazo ? leadPlazo.value : '';
+          var detalle = leadDetalle ? leadDetalle.value.trim() : '';
 
-          if (!nombre || !telefono || !necesidad) {
+          if (!nombre || !telefono || !zona || !servicio || !plazo) {
             event.preventDefault();
-            if (waStatus) waStatus.textContent = 'Completá tu nombre, tu WhatsApp y qué necesitás para armar el mensaje.';
-            var firstEmpty = !nombre ? waNombre : (!telefono ? waTelefono : waNecesidad);
+            if (leadStatus) leadStatus.textContent = 'Completá tu nombre, WhatsApp, zona, tipo de trabajo y para cuándo.';
+            var firstEmpty = !nombre ? leadNombre : (!telefono ? leadTelefono : (!zona ? leadZona : (!servicio ? leadServicio : leadPlazo)));
             if (firstEmpty) firstEmpty.focus();
             return;
           }
 
           event.preventDefault();
-          var mensaje = 'Hola Rivello, soy ' + nombre + '. Mi WhatsApp es ' + telefono + '. Necesito: ' + necesidad;
-          var url = 'https://wa.me/5493417437110?text=' + encodeURIComponent(mensaje);
-          if (waStatus) waStatus.textContent = 'Abriendo WhatsApp con tu mensaje…';
+          var lineas = [
+            'Hola Rivello, quiero pedir un presupuesto.',
+            'Nombre: ' + nombre,
+            'WhatsApp: ' + telefono,
+            'Zona: ' + zona,
+            'Trabajo: ' + servicio,
+            'Para cuándo: ' + plazo
+          ];
+          if (detalle) lineas.push('Detalle: ' + detalle);
+          var url = 'https://wa.me/5493417437110?text=' + encodeURIComponent(lineas.join('\n'));
+          if (leadStatus) leadStatus.textContent = 'Abriendo WhatsApp con tu mensaje…';
 
-          /* Un click de anchor real evita bloqueos de pop-up en navegadores internos. */
           var link = document.createElement('a');
           link.href = url;
           link.target = '_blank';
@@ -2955,8 +3091,11 @@
           link.remove();
         });
 
-        waForm.addEventListener('input', function () {
-          if (waStatus && waStatus.textContent) waStatus.textContent = '';
+        leadForm.addEventListener('input', function () {
+          if (leadStatus && leadStatus.textContent) leadStatus.textContent = '';
+        });
+        leadForm.addEventListener('change', function () {
+          if (leadStatus && leadStatus.textContent) leadStatus.textContent = '';
         });
       }
 
